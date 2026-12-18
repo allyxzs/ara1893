@@ -1,0 +1,17 @@
+{
+  "name": "ara1893-national-parks",
+  "version": "1.0.0",
+  "description": "National Parks Trip Planner: local parks planner \u2014 pass break-even, trails, gateway lodging. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
