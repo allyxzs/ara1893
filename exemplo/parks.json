@@ -1,0 +1,95 @@
+{
+  "budget": 900,
+  "parks": [
+    {
+      "name": "Canyon Verde",
+      "gateway": "Vila Pedra",
+      "entry_day": 35,
+      "annual_pass": 80,
+      "planned_days": 4,
+      "lodging_night": 95,
+      "trails": [
+        {
+          "name": "Rim Loop",
+          "km": 12,
+          "difficulty": "moderate"
+        },
+        {
+          "name": "Falls Path",
+          "km": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Canyon Floor",
+          "km": 18,
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "name": "Lagoa Azul",
+      "gateway": "Porto Lago",
+      "entry_day": 28,
+      "annual_pass": 70,
+      "planned_days": 2,
+      "lodging_night": 80,
+      "trails": [
+        {
+          "name": "Shore Walk",
+          "km": 8,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Reed Boardwalk",
+          "km": 5,
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "name": "Serra do Vento",
+      "gateway": "Alto Vento",
+      "entry_day": 40,
+      "annual_pass": 90,
+      "planned_days": 6,
+      "lodging_night": 105,
+      "trails": [
+        {
+          "name": "Summit Ridge",
+          "km": 22,
+          "difficulty": "hard"
+        },
+        {
+          "name": "Pine Traverse",
+          "km": 14,
+          "difficulty": "moderate"
+        },
+        {
+          "name": "Meadow Circuit",
+          "km": 9,
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "name": "Dunas do Sul",
+      "gateway": "Praia Sul",
+      "entry_day": 22,
+      "annual_pass": 60,
+      "planned_days": 3,
+      "lodging_night": 75,
+      "trails": [
+        {
+          "name": "Dune Crest",
+          "km": 7,
+          "difficulty": "moderate"
+        },
+        {
+          "name": "Lagoon Crossing",
+          "km": 11,
+          "difficulty": "moderate"
+        }
+      ]
+    }
+  ]
+}
